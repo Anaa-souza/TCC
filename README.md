@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # 🩸 HEMUNI
@@ -6,8 +7,8 @@
 
 <br>
 
-[![Sprint](https://img.shields.io/badge/SPRINT-01%20%7C%2002-970000?style=for-the-badge)](.)
-[![Status](https://img.shields.io/badge/STATUS-Em%20desenvolvimento-AE0202?style=for-the-badge)](.)
+[![Sprint](https://img.shields.io/badge/SPRINT-01%20%7C%2002%20%7C%2003-970000?style=for-the-badge)](.)
+[![Status](https://img.shields.io/badge/STATUS-Em%20validação-AE0202?style=for-the-badge)](.)
 [![TCC](https://img.shields.io/badge/PROJETO-TCC%20SENAI-2E2E2E?style=for-the-badge)](.)
 [![UX/UI](https://img.shields.io/badge/UX%2FUI-Figma-970000?style=for-the-badge&logo=figma&logoColor=white)](.)
 
@@ -210,6 +211,7 @@ O MER representa a estrutura conceitual inicial do sistema.
 
 ### Relacionamentos
 
+```text
     TIPO_SANGUÍNEO
            │
            │ possui
@@ -227,6 +229,7 @@ O MER representa a estrutura conceitual inicial do sistema.
            │ promove
            ▼
        CAMPANHA
+```
 
 ---
 
@@ -352,6 +355,84 @@ Realização de testes das funcionalidades implementadas, identificação de pro
 
 ---
 
+# 🏁 Sprint 03 — Testes, Validação e Finalização
+
+A **Sprint 03** corresponde à etapa de validação e finalização do HEMUNI. Após as atividades de planejamento, prototipação e desenvolvimento, esta fase concentra-se na verificação das funcionalidades implementadas e na avaliação do comportamento do sistema.
+
+O objetivo é identificar possíveis falhas, verificar a navegação, analisar a validação dos dados e revisar aspectos relacionados à segurança e à usabilidade da plataforma.
+
+### 🎯 Objetivo
+
+> Verificar o funcionamento do HEMUNI, validar as funcionalidades desenvolvidas, identificar inconsistências e consolidar os resultados obtidos durante o projeto.
+
+---
+
+# 📌 Entregáveis da Sprint 03
+
+| 🧩 Etapa | 📄 Entregável | Status |
+|:---:|:---|:---:|
+| 🖥️ | Revisão das interfaces Web | 🚧 Em validação |
+| 🔐 | Testes de cadastro de usuários | ✅ Documentado |
+| 🔑 | Testes de autenticação | ✅ Documentado |
+| 📋 | Validação de campos obrigatórios | ✅ Documentado |
+| 🔄 | Verificação da navegação | 🚧 Em validação |
+| 👥 | Avaliação dos perfis de acesso | 🚧 Em validação |
+| 📱 | Avaliação da responsividade | 🚧 Em validação |
+| 🛡️ | Revisão de segurança e privacidade | 🚧 Em validação |
+| 📝 | Finalização da documentação técnica | 🚧 Em desenvolvimento |
+
+---
+
+# 🧪 Atividades da Sprint 03
+
+## 🔐 Testes de Cadastro de Usuários
+
+Verificação do processo de cadastro de novos usuários, considerando o preenchimento dos campos obrigatórios e a consistência das informações inseridas na plataforma.
+
+## 🔑 Testes de Autenticação
+
+Avaliação do mecanismo de login, verificando o comportamento do sistema durante o acesso com credenciais válidas e o tratamento de informações incorretas.
+
+## 📋 Validação de Campos Obrigatórios
+
+Verificação dos formulários para identificar campos não preenchidos e avaliar se o sistema apresenta os comportamentos esperados durante o envio das informações.
+
+## 🔄 Testes de Navegação
+
+Verificação do acesso às páginas e funcionalidades do website, considerando a organização dos elementos e a facilidade de utilização da plataforma.
+
+## 👥 Verificação dos Perfis de Acesso
+
+Avaliação das permissões correspondentes aos diferentes perfis de usuários, considerando as funcionalidades destinadas a doadores, pacientes, hospitais e administradores.
+
+## 📱 Responsividade
+
+Avaliação da adaptação das interfaces a diferentes tamanhos de tela, considerando a organização dos elementos e a experiência de utilização.
+
+## 🛡️ Segurança da Informação e LGPD
+
+Revisão dos aspectos relacionados à proteção dos dados pessoais e sensíveis, considerando informações de saúde, controle de acesso e os princípios estabelecidos pela Lei Geral de Proteção de Dados (Lei nº 13.709/2018).
+
+## 📝 Documentação Técnica
+
+Organização e revisão dos registros do projeto, incluindo as etapas de desenvolvimento, modelagem, funcionalidades, testes realizados e resultados obtidos.
+
+---
+
+# 📊 Resultados dos Testes
+
+Os testes documentados no TCC contemplam três verificações principais:
+
+| Teste | Finalidade |
+|:---|:---|
+| Cadastro de usuários | Verificar o preenchimento e a validação das informações |
+| Autenticação de usuários | Avaliar o mecanismo de acesso ao sistema |
+| Campos obrigatórios | Verificar o tratamento de informações não preenchidas |
+
+Os resultados permitem analisar o comportamento das funcionalidades, identificar possíveis inconsistências e orientar melhorias na aplicação.
+
+---
+
 # 🛠️ Ferramentas
 
 | Ferramenta | Utilização |
@@ -367,39 +448,32 @@ Realização de testes das funcionalidades implementadas, identificação de pro
 
 # 📈 Evolução do Projeto
 
-O HEMUNI será desenvolvido em **3 Sprints**, acompanhando a evolução do projeto desde o planejamento até a implementação e validação da solução.
+O HEMUNI foi organizado em **3 Sprints**, acompanhando sua evolução desde o planejamento até o desenvolvimento e a validação da solução.
 
+```text
                             🩸 HEMUNI
                                │
                  ┌─────────────┼─────────────┐
                  ▼             ▼             ▼
             🔴 SPRINT 01   🟠 SPRINT 02   🔴 SPRINT 03
-              PLANEJAR      DESENVOLVER     FINALIZAR
+              PLANEJAR      DESENVOLVER     VALIDAR
                  │             │             │
                  ▼             ▼             ▼
             Identidade     Front-End       Testes
             Requisitos     Back-End        Correções
             MER / DER      Banco           Segurança
             Wireframes     Integração      Resultados
+```
 
 ---
 
-# 🎯 Próximos Passos
+# 🎯 Considerações Finais
 
-Após a etapa inicial de desenvolvimento da Sprint 02, o projeto seguirá para a continuidade da implementação, integração e validação das funcionalidades, conforme o planejamento da equipe.
+O desenvolvimento do HEMUNI permitiu integrar conhecimentos de planejamento de projetos, levantamento de requisitos, prototipação, desenvolvimento Web, modelagem de banco de dados, UX/UI Design e segurança da informação.
 
-> **Transformar os modelos e protótipos definidos na Sprint 01 em funcionalidades reais e avançar na construção do HEMUNI Web.**
+A realização das três Sprints contribuiu para organizar o processo de desenvolvimento, desde a definição da proposta inicial até a implementação e a verificação das funcionalidades.
 
-### 🚧 Sprint 03
-
-- 🖥️ Finalização das interfaces;
-- ⚙️ Conclusão das funcionalidades do Back-End;
-- 🗄️ Revisão e integração do banco de dados;
-- 🔗 Integração dos componentes do sistema;
-- 🔐 Revisão dos mecanismos de segurança;
-- 🧪 Testes e correções;
-- 📋 Validação das funcionalidades;
-- 📝 Finalização da documentação técnica.
+O projeto representa a aplicação prática dos conhecimentos adquiridos durante o curso Técnico em Desenvolvimento de Sistemas, utilizando a tecnologia como ferramenta de apoio à organização e à divulgação de informações relacionadas à doação de sangue.
 
 ---
 
@@ -448,6 +522,7 @@ O HEMUNI nasce com a proposta de utilizar a tecnologia como uma ferramenta de co
 [![GitHub](https://img.shields.io/badge/GitHub-HEMUNI-141414?style=for-the-badge&logo=github)](.)
 [![Sprint 01](https://img.shields.io/badge/Sprint%2001-970000?style=for-the-badge)](.)
 [![Sprint 02](https://img.shields.io/badge/Sprint%2002-AE0202?style=for-the-badge)](.)
+[![Sprint 03](https://img.shields.io/badge/Sprint%2003-970000?style=for-the-badge)](.)
 [![TCC SENAI](https://img.shields.io/badge/TCC-SENAI-AE0202?style=for-the-badge)](.)
 
 <br>
@@ -457,5 +532,7 @@ O HEMUNI nasce com a proposta de utilizar a tecnologia como uma ferramenta de co
 <br>
 
 **Protótipo no Figma/Código/Drive:** [Acessar protótipo](https://drive.google.com/file/d/10H4seZaWsp8mk5QeaPwFCCczM-OAYFzU/view?usp=drive_link)
-link do código: https://drive.google.com/drive/folders/10ibxqNGyjTxRIUY8xRtQfMZvUipDoE2d
+
+**Link do código:** https://drive.google.com/drive/folders/10ibxqNGyjTxRIUY8xRtQfMZvUipDoE2d
+
 </div>
